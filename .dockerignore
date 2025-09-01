@@ -1,0 +1,19 @@
+# Maven build output
+target
+
+# Maven wrapper cache and binaries
+.mvn/wrapper/maven-wrapper.jar
+.mvn
+
+# IDE and VCS
+.idea
+*.iml
+.git
+.gitignore
+
+# Logs and temp files
+*.log
+.DS_Store
+
+# Node/npm (if present in repo)
+node_modules
